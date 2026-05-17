@@ -1,0 +1,6 @@
+@TeamsService_HostAddress = http://localhost:5251
+
+GET {{TeamsService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
